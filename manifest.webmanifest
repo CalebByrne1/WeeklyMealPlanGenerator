@@ -1,0 +1,16 @@
+{
+  "name": "Supper Ledger",
+  "short_name": "Suppers",
+  "description": "A week of high-protein, high-fiber, low-sodium suppers for two, planned around leftovers and gym nights.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08110E",
+  "theme_color": "#0F1B17",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

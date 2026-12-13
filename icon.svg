@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Supper Ledger">
+  <rect width="512" height="512" rx="112" fill="#0F1B17"/>
+  <!-- plate -->
+  <circle cx="256" cy="262" r="128" fill="none" stroke="#4FC38A" stroke-width="30"/>
+  <circle cx="256" cy="262" r="74" fill="none" stroke="#4FC38A" stroke-width="14" opacity=".55"/>
+  <!-- fork -->
+  <rect x="70" y="140" width="16" height="96" rx="8" fill="#E6F0EB"/>
+  <rect x="98" y="140" width="16" height="96" rx="8" fill="#E6F0EB"/>
+  <rect x="126" y="140" width="16" height="96" rx="8" fill="#E6F0EB"/>
+  <path d="M70 226h72v14a26 26 0 0 1-26 26h-20a26 26 0 0 1-26-26z" fill="#E6F0EB"/>
+  <rect x="96" y="250" width="20" height="132" rx="10" fill="#E6F0EB"/>
+  <!-- knife -->
+  <path d="M406 140c22 18 34 58 34 104v20h-34z" fill="#E6F0EB"/>
+  <rect x="406" y="250" width="20" height="132" rx="10" fill="#E6F0EB"/>
+</svg>
